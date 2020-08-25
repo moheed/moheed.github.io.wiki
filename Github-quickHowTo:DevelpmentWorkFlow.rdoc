@@ -11,17 +11,22 @@ On your linux/Mac, open a terminal:
 
 STEP 2: 
 #Global git configuration
+
 `git config --global user.name "Moheed Ahmad"`
+
 `git config --global user.email "moheed.ms@gmail.com"`
 
 
 
 STEP 3:
 #setup the ssh-key so that you can access repo without entering pass
+
 `ssh-keygen -t rsa -b 4096 -C "moheed.ms@gmail.com" -f $HOME/.ssh/id_rsa`
+
 Note: hit enter if prompted for passphrase..
 
 `cat $HOME/.ssh/id_rsa.pub`
+
 [Copy output of this and paste it to:
 https://github.com/settings/keys
 Add ssh-keys box. 
@@ -40,22 +45,27 @@ _github setup is done._
 3. Create a branch to track your changes
 
 git checkout -b <ProjectName/<issue_id>   eg:
+
 `git checkout -b CarSns/1`
 
 4. #Make changes, add/delete/edit files with your favorite editor.
 
-5. #see changes..
+5. #see changes
+
 `git status`
 
 6. #add changes..
+
 `git add <filenmae>`
 
 
 7. #commit changes
+
 `git commit -m "commit msg1" -m "commit msg2"`
 
 8. git push
 git push origin <brarnch_name> eg
+
 `git push origin CarSns/1 ` 
 
 
