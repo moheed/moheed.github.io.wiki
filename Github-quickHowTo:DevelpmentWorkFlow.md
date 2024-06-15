@@ -75,6 +75,6 @@ Create it over [CarSns](https://github.com/mstartit/CarSns)  [or [whatever](http
 
 Done!!!
 
-Reach moheed.ms@gmail.com for if you get face any difficulty.
+Email me if you get face any difficulty.
 
 -Moheed
