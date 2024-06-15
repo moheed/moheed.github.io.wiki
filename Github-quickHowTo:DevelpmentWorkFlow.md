@@ -12,16 +12,16 @@ On your linux/Mac, open a terminal:
 STEP 2: 
 #Global git configuration
 
-`git config --global user.name "Moheed Ahmad"`
+`git config --global user.name "Your Name"`
 
-`git config --global user.email "moheed.ms@gmail.com"`
+`git config --global user.email "yourmail@example.com"`
 
 
 
 STEP 3:
 #setup the ssh-key so that you can access repo without entering pass
 
-`ssh-keygen -t rsa -b 4096 -C "moheed.ms@gmail.com" -f $HOME/.ssh/id_rsa`
+`ssh-keygen -t rsa -b 4096 -C "yourname@example.com" -f $HOME/.ssh/id_rsa`
 
 Note: hit enter if prompted for passphrase..
 
